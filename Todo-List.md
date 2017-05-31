@@ -7,3 +7,4 @@
 * Needs to be able to deal with unmeasured variables to be truly useful; implement as latent GP?
 * Depends statement in DESCRIPTION should really be Imports, but this requires specification of which functions to import in NAMESPACE.
 * Need to add some simple unit tests to make sure the code still works after making changes.
+* The code is using global variables (<<-), which is bad practice, needs refactoring.
