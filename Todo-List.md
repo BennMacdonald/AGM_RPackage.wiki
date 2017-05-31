@@ -8,3 +8,4 @@
 * Depends statement in DESCRIPTION should really be Imports, but this requires specification of which functions to import in NAMESPACE.
 * Need to add some simple unit tests to make sure the code still works after making changes.
 * The code is using global variables (<<-), which is bad practice, needs refactoring.
+* On linux, it should be possible to add simple parallel computation for the chains at each step using `mclapply`.
