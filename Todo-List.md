@@ -4,7 +4,7 @@
 * Allow for passing in ODE system as function. [DONE]
 * Add vignette to document package usage.
 * Look into zero-mean issue for GP -- does it increase rejections?
-* We can probably speed up some calculations of t(X) %*% M %*% X by using the crossprod and tcrossprod functions.
+* We can probably speed up some calculations of `t(X) %*% M %*% X` by using the `crossprod` and `tcrossprod` functions.
 * Eventually, latent variables X will flatten out and noise will be large -- for now, suggest fixing the noise rather than inferring it, so need to remove option to infer it.
 * Needs to be able to deal with unmeasured variables to be truly useful; implement as latent GP? [Done]
 * Depends statement in DESCRIPTION should really be Imports, but this requires specification of which functions to import in NAMESPACE.
